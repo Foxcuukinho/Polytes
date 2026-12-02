@@ -33,6 +33,16 @@ If you want to read the ideas without leaving the branch you are currently worki
 git worktree add ../Polytes-Docs Docs
 ```
 
+## Read the documentation with Obsidian
+
+For the best reading experience, open this repository folder in [Obsidian](https://obsidian.md/) as a vault:
+
+1. Download and install Obsidian.
+2. Select **Open folder as vault**.
+3. Choose the repository folder (or `../Polytes-Docs` if you use a worktree).
+
+Obsidian makes it easier to navigate internal links, preview notes, and explore the documentation through the graph view.
+
 ## Who can write here
 
 Any developer on the project may contribute. You can:
@@ -42,7 +52,7 @@ Any developer on the project may contribute. You can:
 
 ## How to write an idea
 
-Everyone writes in the same file: ideas.md. The format does not need to be perfect, and you do not need to be certain. Drop the idea, even an unfinished one, at the end of the file.
+Everyone writes in the same file: Ideas.md. The format does not need to be perfect, and you do not need to be certain. Drop the idea, even an unfinished one, at the end of the file.
 
 Each idea starts with a status in brackets. A new idea enters as [New]:
 

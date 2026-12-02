@@ -11,9 +11,9 @@ We aim to evolve Polytes through three pillars:
 - OS Integration
 
 All three are equally necessary to achieve the v2 objective.
+You can see more details here: [[Principles]]
 
 ## Scope
 
-The v2 scope consists of 20 subpillars and 36 sub-subpillars distributed across the three main pillars. Each subpillar and sub-subpillar contains multiple features to be developed throughout the v2 releases.
-
-Together, these subpillars, sub-subpillars, and their associated features define the full scope of v2.
+There is not yet a clearly defined scope or objective for v2. We will keep adding things until we feel the scope is complete :)
+The three pillars are equally important, although the community has requested things that mainly fit under Intelligence and OS Integration. See more in [[Ideas]]

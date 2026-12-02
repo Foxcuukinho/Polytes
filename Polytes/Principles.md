@@ -42,11 +42,3 @@ This pillar connects Polytes to the computer environment so he can interact with
 
 - **System Integration** connects Polytes to the operating system's underlying processes and mechanisms.
   - **Process** defines how Polytes relates to operating-system processes, including the use of a separate process associated with the stickman.
-
-## v2 scope
-
-When we say v2, we refer to all upcoming v1.x.0 releases, not a single update.
-
-The v2 scope consists of 12 subpillars and 12 sub-subpillars distributed across the three main pillars. Each subpillar and sub-subpillar contains multiple features.
-
-Together, these define the full scope of v2 and the features that will be developed across the upcoming v1.x.0 releases.

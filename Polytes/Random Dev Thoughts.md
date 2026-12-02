@@ -1,0 +1,1 @@
+- Thinking should consume energy. *Choosing to think* should also take energy into account.
